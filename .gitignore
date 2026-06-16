@@ -1,0 +1,13 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+.codex/
+.agents/
+.env
+.env.*
+!.env.example
+*.log
+*.xcuserdata/
+*.xcuserstate
+*.xcarchive/
